@@ -15,6 +15,10 @@ We run it on Scala 3 and publish the libraries behind it:
 | [logging4s](https://github.com/Sendline-now/logging4s) | Structured logging |
 | [metrics4s](https://github.com/Sendline-now/metrics4s) | Typed Prometheus metrics |
 | [oauth4s](https://github.com/Sendline-now/oauth4s) | OAuth 2.0 and OpenID Connect client |
+| [clickhouse4s](https://github.com/Sendline-now/clickhouse4s) | ClickHouse client over the native protocol and HTTP |
+| [surreal4s](https://github.com/Sendline-now/surreal4s) | SurrealDB client with compiler-checked graph queries |
+| [opensearch4s](https://github.com/Sendline-now/opensearch4s) | OpenSearch client with typed queries and aggregations |
+| [errand4s](https://github.com/Sendline-now/errand4s) | Durable jobs and a transactional outbox on MongoDB |
 
 No core module depends on an effect system. cats-effect, ZIO, Kyo and rapid are separate modules.
 
