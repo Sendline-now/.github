@@ -19,6 +19,7 @@ We run it on Scala 3 and publish the libraries behind it:
 | [surreal4s](https://github.com/Sendline-now/surreal4s) | SurrealDB client with compiler-checked graph queries |
 | [opensearch4s](https://github.com/Sendline-now/opensearch4s) | OpenSearch client with typed queries and aggregations |
 | [errand4s](https://github.com/Sendline-now/errand4s) | Durable jobs and a transactional outbox on MongoDB |
+| [testkit4s](https://github.com/Sendline-now/testkit4s) | Real services for tests: MongoDB, ClickHouse, Valkey or any container, shared by every suite |
 
 No core module depends on an effect system. cats-effect, ZIO, Kyo and rapid are separate modules.
 
