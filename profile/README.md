@@ -23,6 +23,6 @@ We run it on Scala 3 and publish the libraries behind it:
 | [limits4s](https://github.com/Sendline-now/limits4s) | Rate limiting that holds across every copy of a backend, in Valkey, Redis or memory |
 | [bridge4s](https://github.com/Sendline-now/bridge4s) | One interface for cats-effect, ZIO, Kyo, rapid and ox, for authors of libraries |
 
-No core module depends on an effect system. cats-effect, ZIO, Kyo and rapid are separate modules.
+No core module depends on an effect system. cats-effect, ZIO, Kyo, rapid and ox are separate modules.
 
 Docs are at **[oss.sendline.now](https://oss.sendline.now)**. The libraries are on [Maven Central](https://central.sonatype.com/namespace/now.sendline) under Apache 2.0.
